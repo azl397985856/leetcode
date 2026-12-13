@@ -5,6 +5,7 @@
 - 📖 博客 [lucifer.ren](https://lucifer.ren)：从零实现区块链、MEV 与三明治攻击、预言机、DeFi、钱包安全、Gas 机制——全部系列文章配可运行的 Python 代码
 - 📱 公众号「力扣加加」：已转型 Web3 与理财方向
 - 💰 AI 工具注册返现（你免费注册使用，我拿点推广佣金，不影响你任何权益）：[Loomy · 讯飞 AI 办公助理](https://loomy.cgref.cn/github) ｜ [讯飞智文 · AI 一键生成 PPT](https://zhiwen.cgref.cn/github) ｜ [Seko · 商汤 AI 视频创作](https://seko.cgref.cn/github) ｜ [火山引擎 · 豆包大模型 API](https://volcengine.cgref.cn/github)
+- 📈 长期返佣（你消费我抽成，推荐好工具持续更新）：[讯飞绘文 · AI 图文创作 40%](https://turbodesk.cgref.cn/s/9we2lygkgo) ｜ [函子 Zion · 对话生成应用 50%](https://functorz.cgref.cn/s/zdkj8jjn1r) ｜ [SoundView · AI 视频翻译 50%](https://soundviewai.cgref.cn/s/2znrvr2er7)
 
 ---
 
